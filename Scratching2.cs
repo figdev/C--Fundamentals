@@ -2,7 +2,7 @@
 
 using System; // "Console.WriteLine" doesnt need System. if "using System;" is present
 
-namespace Scratching {
+namespace Scratching2 {
     public class Program {
         public static void Main(String[] args)
         {
